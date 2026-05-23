@@ -39,5 +39,15 @@ Aunque la energía cinética promedio sea constante a una temperatura fija, las 
 
 **Raíz de la velocidad cuadrática media (*u<sub>rms*):** Es la raíz cuadrada del promedio del cuadrado de las velocidades. Es fundamentalmente porque define la energía cinética promedio por la fórmula: 
 
-### $$EC= \frac{1}{2}mv^2$$
+<p align="center"> 
+ $\mathbf{\overline{EC} = \frac{1}{2}m\overline{u}^2}$
+</p>
 
+Matemáticamente se calcula como:
+<p align="center"> 
+ $u_{rms} = \sqrt{\frac{3RT}{\mathcal{M}}}$ $\textit{(donde M es la masa molar)}$
+</p>
+
+### Efecto de la Temperatura y la Masa Molar 
+
+Al aumentar la temperatura, la curva se desplaza hacia la derecha, se aplana y se hace más amplia. Esto indica que el intervalo de velocidades moleculares aumenta y el pico se mueve hacia valores más altos. Mientras que con la masa molar a una misma temperatura, cuanto menos masa tengan las partículas del gas, mayor será su velocidad promedio. Las curvas se desplazan a la derecha y se aplanan para gases ligeros como $H_{2}$ o $H_{e}$, mientras que los gases pesados como el $O_{2}$ se mueven más lento.
