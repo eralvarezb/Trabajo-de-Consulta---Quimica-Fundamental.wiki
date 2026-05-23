@@ -2,7 +2,8 @@
 
 ### Temas Principales: 
 
-* [[Teoría cinética-molecular de los gases]] (Por: Erick Alvarez Beltrán)
+* [[Teoría-Cinética‐Molecular-de-los-Gases]] (Por: Erick Alvarez Beltrán)
 * [[Propiedades Coligativas]] (Por:)
 * [[Estructuras de sólidos]] (Por:)
+
 
