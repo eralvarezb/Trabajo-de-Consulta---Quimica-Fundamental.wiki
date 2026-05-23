@@ -82,6 +82,21 @@ Al aumentar la temperatura, la curva se desplaza hacia la derecha, se aplana y s
 $\frac{r_{1}}{r_{2}}=\sqrt{\frac{M_{2}}{M_{1}}}$
 </p>
 
-##### Por ejemplo: Un globo que se llene de $H_{e}$ se desinfla más rápido que uno lleno de aire porque la velocidad de efusión a través de los poros del globo es bastante más rápida para átomos ligeros como el $H_{e}$ que para las moléculas de aire. Otro ejemplo de aplicación importante es la separación de isótopos de uranio ($^{235}UF_{6}$ y $^{238}UF_{6}$) mediantes plantas de difusión por membranas porosas.
 
+Por ejemplo: Un globo que se llene de $H_{e}$ se desinfla más rápido que uno lleno de aire porque la velocidad de efusión a través de los poros del globo es bastante más rápida para átomos ligeros como el $H_{e}$ que para las moléculas de aire. Otro ejemplo de aplicación importante es la separación de isótopos de uranio ($^{235}UF_{6}$ y $^{238}UF_{6}$) mediante plantas de difusión por membranas porosas.
+
+## Desviaciones del Comportamiento Ideal
+
+La ecuación del gas ideal (PV=nRT) y la teoría cinética-molecular toman como referente un modelo donde las moléculas de gas no ocupen espacio y no experimentan fuerzas de atracción ni repulsión entre sí. A pesar de ello los gases reales se desvían notablemente de este comportamiento ideal bajo ciertas condiciones específicas.
+
+### El efecto de la presión 
+
+Uno de los métodos más precisos para evaluar qué tanto se distancia un gas del comportamiento ideal es estudiar el factor de compresibilidad para 1 mol de sustancia. En un modelo teóricamente ideal, este factor debe mantenerse constante y ser igual a 1 sin importar la presión que se le ejerza.
+
+<p align="center">
+$\frac{PV}{RT}=1$
+
+</p>
+
+Si se grafican los comportamientos de gases reales como $CH_{4}$, $H_{2}$, $N_{2}$ y $CO_{2}$ en función de la presión, se pueden distinguir tres puntos críticos: 
 
