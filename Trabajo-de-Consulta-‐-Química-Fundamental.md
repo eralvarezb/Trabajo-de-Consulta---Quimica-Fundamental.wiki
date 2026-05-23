@@ -1,6 +1,6 @@
 # **Trabajo de Consulta**
 
-Temas Principales: 
+### Temas Principales: 
 
 * [[Teoría cinético molecular de los gases]] (Por: Erick Alvarez Beltrán)
 * [[Propiedades Coligativas]] (Por:)
