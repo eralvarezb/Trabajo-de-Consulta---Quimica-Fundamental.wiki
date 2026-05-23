@@ -1,0 +1,31 @@
+# **Definición y Origen de la Teoría**
+
+La ecuación del gas ideal describe cómo se comportan los gases, pero no por qué. Para entender lo que sucede con las partículas a nivel molecular, se desarrolló la teoría cinética-molecular de los gases (la teoría de las moléculas en movimiento). Esta teoría fue desarrollada durante un periodo aproximadamente de 100 años por físicos como Ludwig Boltzmann, James Clerk Maxwell y Rudolf Clausius.
+
+## Postulados fundamentales de la teoría
+
+Esta teoría plantea que las moléculas se comportan como esferas duras sin estructura interna bajo los siguientes postulados:
+
+#### 1. Volumen despreciable:
+Los gases consisten en grandes cantidades de moléculas en continuo movimiento aleatorio. Las distancias entre ellas son muy grandes, por lo que el volumen combinado de las moléculas es insignificante comparado con el volumen total en el que está contenido el gas.
+
+#### 2. Fuerzas intermoleculares:
+Las fuerzas de atracción y repulsión entre las moléculas del gas son insignificantes, no se atraen ni se repelen.
+
+#### 3. Colisiones elásticas:
+Se puede transferir energía entre las moléculas durante las colisiones, pero siempre y cuando la temperatura del gas permanezca constante, la energía cinética promedio de las moléculas no cambia con el tiempo.
+
+#### 4. Temperatura: 
+La energía cinética de las moléculas es proporcional a la temperatura absoluta del gas en Kelvins. A una temperatura dada, las moléculas de todos los gases tienen la misma energía cinética promedio.
+
+## Origen Molecular de la Presión y Leyes Ideales
+
+**Origen de la presión:** La presión de un gas es ocasionada por el impacto y las colisiones de moléculas contra las paredes del recipiente que lo contiene. Su magnitud depende de la frecuencia y la fuerza de esos choques.
+
+**Ley de Boyle:** Al aumentar el volumen de temperatura constante, las moléculas deben moverse una mayor distancia entre colisiones. Esto disminuye la cantidad de choques por unidad de tiempo contra las paredes haciendo que la presión disminuya.
+
+**Ley de Charles:** Al aumentar la temperatura a volumen constante, se incrementa la energía cinética promedio y las moléculas se mueven más rápido, ocasionando colisiones más frecuentes y enérgicas contra las paredes, lo que aumenta la presión. 
+
+**Ley de Avogadro y Dalton:** La presión es directamente proporcional al número de moles. Si las moléculas no se atraen ni se repelen, la presión total será simplemente la suma de las presiones individuales de los gases (Dalton).
+
+
