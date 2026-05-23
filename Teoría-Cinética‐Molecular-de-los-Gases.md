@@ -61,6 +61,7 @@ Al aumentar la temperatura, la curva se desplaza hacia la derecha, se aplana y s
 ## Difusión, Efusión y Ley de Graham
 
 * **Difusión:** Es la mezcla gradual de las moléculas de un gas con moléculas de otro gas en virtud de sus propiedades cinéticas. Aunque las velocidades de las moléculas son muy altas (ej. 515m/s) la difusión con el aire sucede de forma gradual debido a que las moléculas experimentan miles de millones de colisiones por segundo en su trayectoria. (Distancia media libre)
+> Distancia media libre: Es la distancia promedio recorrida por una molécula entre colisiones en linea recta.
 
 <p align="center">
 <img width="250" height="300" alt="Screenshot_20260523-170649_Drive" src="https://github.com/user-attachments/assets/57b9a427-e325-433c-acaa-c5bdf2f03b73" />
@@ -81,5 +82,6 @@ Al aumentar la temperatura, la curva se desplaza hacia la derecha, se aplana y s
 $\frac{r_{1}}{r_{2}}=\sqrt{\frac{M_{2}}{M_{1}}}$
 </p>
 
-##### Por ejemplo: Un globo que se llene de $H_{e}$ se desinfla más rápido que uno lleno de aire porque la velocidad de efusión a través de los poros del globo es bastante más rápida para átomos ligeros como el $H_{e}$ que para las moléculas de aire.
+##### Por ejemplo: Un globo que se llene de $H_{e}$ se desinfla más rápido que uno lleno de aire porque la velocidad de efusión a través de los poros del globo es bastante más rápida para átomos ligeros como el $H_{e}$ que para las moléculas de aire. Otro ejemplo de aplicación importante es la separación de isótopos de uranio ($^{235}UF_{6}$ y $^{238}UF_{6}$) mediantes plantas de difusión por membranas porosas.
+
 
