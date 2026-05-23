@@ -28,4 +28,16 @@ La energía cinética de las moléculas es proporcional a la temperatura absolut
 
 **Ley de Avogadro y Dalton:** La presión es directamente proporcional al número de moles. Si las moléculas no se atraen ni se repelen, la presión total será simplemente la suma de las presiones individuales de los gases (Dalton).
 
+## Distribución de Velocidades Moleculares. 
+
+Aunque la energía cinética promedio sea constante a una temperatura fija, las moléculas individuales se mueven a diferentes velocidades debido a que chocan y cambian de dirección constantemente.
+
+### Tipos de velocidades en la curva
+**Velocidad más probable (*u<sub>mp*):** Es el pico de la curva, que representa la velocidad del mayor número de moléculas.
+
+**Velocidad promedio (*u<sub>prom*):** La medida de las velocidades de las moléculas.
+
+**Raíz de la velocidad cuadrática media (*u<sub>rms*):** Es la raíz cuadrada del promedio del cuadrado de las velocidades. Es fundamentalmente porque define la energía cinética promedio por la fórmula: 
+
+### $$EC= \frac{1}{2}mv^2$$
 
