@@ -50,4 +50,36 @@ Matemáticamente se calcula como:
 
 ### Efecto de la Temperatura y la Masa Molar 
 
+<p align="center">
+<img width="600" height="300" alt="Screenshot_20260523-140922_Drive" src="https://github.com/user-attachments/assets/ec269427-1fbb-4485-8ac2-6ea309a0a81e" />
+
+###### _**Figura1:** a) Distribución de las velocidades del nitrógeno gaseoso a tres temperaturas. Mientras más alta es la temperatura, las moléculas alcanzan velocidades más altas. b) Distribución de las velocidades para tres gases a 300K. A una temperatura determinada, las moléculas más ligeras se mueven con mayor rapidez._
+</p>
+
 Al aumentar la temperatura, la curva se desplaza hacia la derecha, se aplana y se hace más amplia. Esto indica que el intervalo de velocidades moleculares aumenta y el pico se mueve hacia valores más altos. Mientras que con la masa molar a una misma temperatura, cuanto menos masa tengan las partículas del gas, mayor será su velocidad promedio. Las curvas se desplazan a la derecha y se aplanan para gases ligeros como $H_{2}$ o $H_{e}$, mientras que los gases pesados como el $O_{2}$ se mueven más lento.
+
+## Difusión, Efusión y Ley de Graham
+
+* **Difusión:** Es la mezcla gradual de las moléculas de un gas con moléculas de otro gas en virtud de sus propiedades cinéticas. Aunque las velocidades de las moléculas son muy altas (ej. 515m/s) la difusión con el aire sucede de forma gradual debido a que las moléculas experimentan miles de millones de colisiones por segundo en su trayectoria. (Distancia media libre)
+
+<p align="center">
+<img width="250" height="300" alt="Screenshot_20260523-170649_Drive" src="https://github.com/user-attachments/assets/57b9a427-e325-433c-acaa-c5bdf2f03b73" />
+
+###### _Figura2: Difusión de una molécula de gas._
+</p>
+
+
+* **Efusión:** Es el proceso mediante el cual un gas bajo presión se escapa de un compartimiento de un contenedor a otro atravesando por un pequeño orificio. Aunque la naturaleza de la efusión es distinta a la difusión, la velocidad de efusión de un gas tiene la misma forma que la ley de difusión de Graham.
+<p align="center">
+<img width="300" height="289" alt="Screenshot_20260523-140750_Drive" src="https://github.com/user-attachments/assets/344027b3-fdef-4080-88be-007691009f07" />
+
+###### _FIgura3: Efusión de los gases. Las moléculas de los gases se mueven de un espacio de alta presión, a uno de menor presión a través de un orificio._
+</p>
+
+* **Ley de Graham:** Esta ley establece que las velocidades de efusión o difusión de dos gases son inversamente proporcionales a las raíces de sus masas molares: 
+<p align="center">
+$\frac{r_{1}}{r_{2}}=\sqrt{\frac{M_{2}}{M_{1}}}$
+</p>
+
+##### Por ejemplo: Un globo que se llene de $H_{e}$ se desinfla más rápido que uno lleno de aire porque la velocidad de efusión a través de los poros del globo es bastante más rápida para átomos ligeros como el $H_{e}$ que para las moléculas de aire.
+
