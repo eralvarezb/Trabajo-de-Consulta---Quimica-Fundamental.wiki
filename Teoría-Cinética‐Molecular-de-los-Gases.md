@@ -100,3 +100,68 @@ $\frac{PV}{RT}=1$
 
 Si se grafican los comportamientos de gases reales como $CH_{4}$, $H_{2}$, $N_{2}$ y $CO_{2}$ en función de la presión, se pueden distinguir tres puntos críticos: 
 
+
+<p align="center">
+<img width="600" height="350" alt="Screenshot_20260525-132421_Photos" src="https://github.com/user-attachments/assets/70df05a3-0c6b-4d63-83c9-a0f583729236" />
+
+###### Figura4: Efecto de la presión sobre el comportamiento de varios gases. Datos para 1 mol de gas en todos los casos. Los datos para el $N_{2}$, $CH_{4}$ y $H_{2}$ están a 300 K; los datos para el $CO_{2}$ están a 313 K.
+</p>
+
+
+<p align="center">
+<img width="450" height="300" alt="Screenshot_20260525-132500_Photos" src="https://github.com/user-attachments/assets/df0e0b98-e353-4406-be3b-c745e8fc1869" />
+
+###### Figura5: El efecto de la temperatura y la presión en el comportamiento del gas nitrógeno.
+</p>
+
+* **A presiones bajas** todos los gases reales denotan un comportamiento ideal. Los valores de $\frac{PV}{RT}$ convergen en 1 cuando la presión tiene tendencia a 0. En presiones regulares menores a 10 atm, la desviación es pequeña y se puede usar la ecuación del gas ideal sin que se generen grandes errores. (Ver Figura4)
+
+* **A presiones intermedias** la curva de la mayoría de los gases desciende por debajo de la línea ideal ($\frac{PV}{RT}<1$). Esto sucede porque a distancias cortas actúan las fuerzas intermoleculares y estas reducen la fuerza de impactos moleculares contra las paredes y así se disminuye la presión experimental en comparación con la ideal. (Ver Figura4)
+
+* **A presiones altas** la curva asciende de forma continua por encima de la línea ideal ($\frac{PV}{RT}>1$). Al exponerse a una presión alta las moléculas están extremadamente juntas y el volumen molecular propio ya no puede ser ignorado. El volumen libre disponible para el movimiento se reduce significativamente, provocando que el volumen real sea mayor al predicho idealmente. (Ver Figura4)
+
+### Efecto de la temperatura
+
+La temperatura también es un factor bastante importante en el comportamiento no ideal. Al aumentar la temperatura el comportamiento de un gas real se aproxima mucho más al del gas ideal.
+
+* **A bajas temperaturas** la energía cinética promedio de las moléculas disminuye, careciendo del impulso necesario para romper las atracciones mutuas al chocar. Las moléculas al chocar tienden a adherirse y esto acentúa la desviación negativa de $\frac{PV}{RT}$.
+
+* **A altas temperaturas** se reduce significativamente el efecto de las atracciones intermoleculares. Si se aumenta la energía cinética molecular, las desviaciones por debajo de la línea del comportamiento ideal disminuyen o hasta desaparecen como en el caso del $N_{2}$ a 1000 K (Ver Figura5).
+
+## La Ecuación de Van der Waals
+
+Con el propósito de estudiar y predecir el comportamiento de los gases reales con mayor exactitud en presiones elevadas, el físico Johannes Van der Waals modificó la ecuación del gas ideal introduciendo dos términos de corrección que consideran las fuerzas intermoleculares y los volúmenes moleculares finitos.
+
+<p align="center">
+($P+\frac{a{n}^2}{V^2}$) ($V-nb$)= $nRT$
+
+</p>
+
+* $P$ es la presión medida experimentalmente del gas. 
+* $V$ es el volumen del recipiente que contiene el gas
+* $n$ es el número de moles del gas
+* $R$ es la constante de los gases
+* $T$ es la temperatura absoluta
+* $a$ y $b$ son las constantes de Van der Waals que se determinaron experimentalmente y tienen valores positivos específicos para cada tipo de gas.
+
+### Corrección de Presión
+
+Cuando una molécula se acerca a la pared de su contenedor, las atracciones intermoleculares que ejercen las moléculas vecinas la empujan hacia atrás, esto reduce la velocidad y el impacto de esta molécula contra la pared, lo que genera que la presión medida de un gas real sea menor que la presión que ejercería si se comportara idealmente.
+
+<p align="center">
+${P_{ideal}} = {P_{real}} + \frac{an^2}{V^2}$
+
+</p>
+
+El número de encuentros moleculares por cada unidad de volumen aumenta con el cuadrado del número de moléculas por unidad de volumen, por lo tanto, la constante $a$ representa qué tan fuerte se atraen las moléculas entre sí de determinado gas.
+
+### Corrección de Volumen
+
+Para un gas ideal, las moléculas se consideran puntos matemáticos que no poseen volumen, mientras que, para un gas real las moléculas ocupan un volumen. El volumen libre real que tiene cada molécula para moverse no es todo el volumen del recipiente, sino otro volumen corregido al que se le resta el espacio que ocupan físicamente el resto de moléculas.
+
+<p align="center">
+${V_{ideal}} = V - nb$
+
+</p>
+
+La constante $b$ representa el volumen excluido por cada mol de gas y es una medida de tamaño atómico. Por lo general mientras más grande es una molécula o átomo, el valor de $b$ es más grande.
