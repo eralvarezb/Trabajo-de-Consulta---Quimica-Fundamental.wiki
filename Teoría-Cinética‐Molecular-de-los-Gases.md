@@ -165,3 +165,88 @@ ${V_{ideal}} = V - nb$
 </p>
 
 La constante $b$ representa el volumen excluido por cada mol de gas y es una medida de tamaño atómico. Por lo general mientras más grande es una molécula o átomo, el valor de $b$ es más grande.
+
+# Calorimetría
+
+La calorimetría es una técnica experimental de laboratorio empleada para medir los cambios de calor en los procesos físicos y químicos, determinando el valor de entalpía($\(\Delta \)H$) o de energía interna ($\(\Delta \)E) al medir el flujo de calor.
+
+### Calor Específico y Capacidad Calorífica
+
+Todas las sustancias cambian de temperatura cuando se les transfiere calor, pero la magnitud de este cambio varía de una sustancia a otra. 
+
+* **La capacidad calorífica** ($C$) es una propiedad extensiva que se define como la cantidad de calor requerida para elevar la temperatura de una muestra de sustancia en un grado Celsius o un Kelvin. 
+
+<p align="center">
+$C = ms$
+
+(Donde $m$ es la masa en gramos y s el calor específico)
+</p>
+
+* **El calor específico** ($s$) es una propiedad intensiva que se define como la cantidad de calor necesaria para elevar un grado Celsius o un Kelvin la temperatura de una unidad de masa de cierta sustancia.
+
+* **Capacidad calorífica molar** (${C_{m}}$) Es la capacidad calorífica de un mol de una sustancia pura.
+
+### Ecuaciones de Transferencia de Calor
+
+El calor específico se calcula experimentalmente midiendo el cambio de temperatura ($\Delta$)T que sufre una masa conocida ($m$) al ganar o perder una cantidad de calor ($q$): 
+
+<p align="center">
+$$s= \frac{q}{m \times \Delta T}$$
+
+</p>
+
+Si reacomodamos la fórmula, obtenemos la expresión para calcular la transferencia de calor:
+
+<p align="center">
+
+$$q = m \times s \times \Delta T$$
+
+$$q = C \times \Delta T$$
+
+### Convención de Signos para el Calor ($q$)
+
+* En **procesos endotérmicos** ($q>0$) la muestra absorbe calor y su temperatura aumenta.
+* En **procesos exotérmicos** ($q<0$) la muestra libera o pierde calor y su temperatura disminuye.
+
+### Calorimetría a Presión Constante
+
+Se utiliza para medir el calor en reacciones distintas a la combustión, tales como la neutralización ácido-base, calores de disolución y dilución, que se llevan a cabo en disolución acuosa abierta. En este sistema, los reactivos y productos disueltos forman un sistema, mientras que el agua de la disolución actúa como el entorno. Al considerarse un sistema aislado, el calor total se debe conservar. 
+
+<p align="center"
+
+$${q_{reac}} = -{q_{disol}}$$
+
+El calor que libera o absorbe la disolución es calculado a partir de la masa total de la mezcla líquida y la variación de la temperatura.
+
+$${q_{disol}} = s \times {m_{diso}} \times \Delta T$$
+
+</p>
+
+* Generalmente se asume que el calor específico de la disolución acuosa es igual al del agua pura, y que su densidad es 1,0 g/mL para estimar la masa a partir del volumen mezclado.
+
+* Como este proceso ocurre a presión constante, el cambio de entalpía es equivalente al calor de reacción medido y si la temperatura de la disolución se eleva, la reacción es exotérmica y su $\Delta {H_{reac}}$ es negativo.
+
+### Calorimetría a Volumen Constante
+
+Este método se usa principalmente para medir calores de combustión de compuestos orgánicos, alimentos y combustibles de manera bastante precisa. Dado que las paredes de la bomba de acero en la que se lleva acabo este proceso son rígidas, el volumen permanece constante durante el proceso. Por lo tanto, los cambios de calor corresponden a la energía interna y no al cambio en la entalpía.
+
+Como no entra ni sale calor de todo el conjunto del calorímetro hacia el exterior, el sistema se describe de la siguiente manera: 
+
+<p align="center">
+${q_{sistema}} = {q_{cal}} + {q_{reac}} = 0$
+
+</p>
+
+<p align="center">
+${q_{reac}} = -{q_{cal}}$
+
+</p>
+
+Donde ${q_{cal}}$ representa el calor que absorbió conjuntamente la masa de agua, la bomba de acero y todos los componentes físicos del sistema.
+
+
+# Referencias Bibliográficas
+
+* Brown, T. L., LeMay, H. E., Bursten, B. E., Murphy, C. J., Woodward, P. M., & Stoltzfus, M. W. (2014). Química: La ciencia central (12.ª ed., pp. 175-179, 402-412). Pearson Educación.
+
+* Chang, R., & Goldsby, K. A. (2017). Química (12.ª ed., pp. 202-212, 246-249). McGraw-Hill Interamericana.
