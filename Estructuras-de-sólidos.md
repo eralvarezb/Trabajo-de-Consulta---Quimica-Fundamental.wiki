@@ -23,7 +23,7 @@ Carecen de una periodicidad a larga distancia; el arreglo de sus átomos es pred
 # Las 7 familias (sistemas)  cristalinas básicas
 Existen 7 formas geométricas básicas para las celdas unitarias, definidas por las longitudes de sus ejes (_a,b,c_) y los longitudes entre ellos (α,β,γ ).
 
-<img width="1190" height="1322" alt="image" src="https://github.com/user-attachments/assets/b9e032ea-3653-4b0e-a6a1-5db1f593717d" />
+<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/b9e032ea-3653-4b0e-a6a1-5db1f593717d" />
 
 
 **1.Cúbico** : Posee la máxima simetría, con todos sus ejes iguales y ángulos de 90° ((a=b=c;α=β=γ=90°). Ejemplos: Cobre, Oro y Cloruro de Sodio.
