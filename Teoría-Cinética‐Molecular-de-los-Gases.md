@@ -250,3 +250,5 @@ Donde ${q_{cal}}$ representa el calor que absorbió conjuntamente la masa de agu
 * Brown, T. L., LeMay, H. E., Bursten, B. E., Murphy, C. J., Woodward, P. M., & Stoltzfus, M. W. (2014). Química: La ciencia central (12.ª ed., pp. 175-179, 402-412). Pearson Educación.
 
 * Chang, R., & Goldsby, K. A. (2017). Química (12.ª ed., pp. 202-212, 246-249). McGraw-Hill Interamericana.
+
+* Kauzmann, W. (1970). *Teoría cinética de los gases: Propiedades térmicas de la materia* (Vol. 1). Editorial Reverté.
