@@ -5,7 +5,9 @@ Por lo general un liquido en un recipiente cerrado establece un equilibrio con s
 se denomina presión de vapor. Una sustancia sin presión de vapor apreciable es no volátil, mientras que la que muestra una presión de vapor es volátil.
 Si comparamos las presiones de vapor de diversos disolventes con las de sus disoluciones, vemos que la adición de un soluto no volátil a un disolvente siempre baja la presión de vapor. Este efecto se ilustra en la figura 1.
 
-<img width="185" height="384" alt="image" src="https://github.com/user-attachments/assets/089b29b4-c6b7-45a9-a512-55928654ecdc" /> figura 1
+<img width="185" height="384" alt="image" src="https://github.com/user-attachments/assets/089b29b4-c6b7-45a9-a512-55928654ecdc" /> 
+
+#####figura1
 
 El grado en que un soluto no volátil abate la presión de vapor es proporcional a su concentración. Esta relación se expresa con la ley de Raoult, que dice que la presión parcial ejercida por el vapor de disolvente sobre una disolución, PA, es igual al producto de la fracción molar del disolvente en la disolución, XA, y la presión de vapor del disolvente puro:
 
